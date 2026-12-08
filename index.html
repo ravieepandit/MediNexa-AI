@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediNexa AI | Smart Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>MediNexa <span>AI</span></h2>
+            <p>Smarter Healthcare</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <button class="nav-link active" data-page="dashboard">🏠 Dashboard</button>
+
+            <button class="nav-link" data-page="services">🩺 Health Services</button>
+
+            <button class="nav-link" data-page="assistant">🤖 AI Assistant</button>
+
+            <button class="nav-link" data-page="reports">📄 Report Analyzer</button>
+
+            <button class="nav-link" data-page="reminders">💊 Medicine Reminder</button>
+
+            <button class="nav-link" data-page="records">📁 Health Records</button>
+
+            <button class="nav-link" data-page="tracker">📊 Health Tracker</button>
+
+            <button class="nav-link" data-page="insights">💡 Health Insights</button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Powered by AI</p>
+            <p>MediNexa AI © 2026</p>
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2 id="page-title">Dashboard</h2>
+                <p>Your personal healthcare companion</p>
+            </div>
+
+            <div class="profile">
+                <span>👤</span>
+                <span>User</span>
+            </div>
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section id="page-dashboard" class="page active-page">
+
+            <div class="welcome-card">
+                <h1>Welcome to MediNexa AI 👋</h1>
+                <p>Your health journey starts here.</p>
+                <p>Smarter Healthcare. Better Living.</p>
+
+                <button class="primary-btn" data-page="assistant">
+                    Explore AI Assistant
+                </button>
+            </div>
+
+            <h2 class="section-heading">Your Healthcare Dashboard</h2>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>🤖 AI Health Assistant</h3>
+                    <p>Get general health information with AI assistance.</p>
+                    <button data-page="assistant">Explore</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📄 Report Analyzer</h3>
+                    <p>Understand your medical report in simple language.</p>
+                    <button data-page="reports">Explore</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>💊 Medicine Reminder</h3>
+                    <p>Keep track of your medicine schedule.</p>
+                    <button data-page="reminders">Explore</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📁 Digital Health Records</h3>
+                    <p>Maintain a list of your health documents.</p>
+                    <button data-page="records">Explore</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📊 Daily Health Tracker</h3>
+                    <p>Track your daily water, sleep and steps.</p>
+                    <button data-page="tracker">Explore</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>💡 Health Insights</h3>
+                    <p>Explore useful health and wellness information.</p>
+                    <button data-page="insights">Explore</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- HEALTH SERVICES -->
+        <section id="page-services" class="page">
+
+            <h1>Our Health Services</h1>
+            <p>Explore the smart healthcare features of MediNexa AI.</p>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>🤖 AI Health Assistant</h3>
+                    <p>Ask general health-related questions.</p>
+                    <button data-page="assistant">Open Service</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📄 Medical Report Analyzer</h3>
+                    <p>Upload a medical report for an AI-generated explanation.</p>
+                    <button data-page="reports">Open Service</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>💊 Medicine Reminder</h3>
+                    <p>Save your medicine names and timings.</p>
+                    <button data-page="reminders">Open Service</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📁 Digital Health Records</h3>
+                    <p>Maintain a list of your health documents.</p>
+                    <button data-page="records">Open Service</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📊 Daily Health Tracker</h3>
+                    <p>Record daily health activities.</p>
+                    <button data-page="tracker">Open Service</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>💡 Health Insights</h3>
+                    <p>Read helpful wellness tips.</p>
+                    <button data-page="insights">Open Service</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- AI ASSISTANT -->
+        <section id="page-assistant" class="page">
+
+            <div class="feature-panel">
+                <h1>🤖 AI Health Assistant</h1>
+                <p>Ask your general health-related questions.</p>
+
+                <div class="form-group">
+                    <label for="question">Enter your question</label>
+
+                    <textarea id="question"
+                        placeholder="Example: What are the benefits of drinking enough water?"></textarea>
+                </div>
+
+                <button id="ask-ai-button" class="primary-btn" type="button">
+                    Ask MediNexa AI
+                </button>
+
+                <div id="chat-result" class="result-box">
+                    Your AI response will appear here.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- REPORT ANALYZER -->
+        <section id="page-reports" class="page">
+
+            <div class="feature-panel">
+                <h1>📄 Medical Report Analyzer</h1>
+
+                <p>Upload your medical report to understand its contents.</p>
+
+                <div class="form-group">
+                    <label for="report-file">Select Medical Report</label>
+
+                    <input type="file" id="report-file"
+                        accept=".pdf,.jpg,.jpeg,.png">
+                </div>
+
+                <button id="analyze-report-button" class="primary-btn" type="button">
+                    Analyze Report
+                </button>
+
+                <div id="report-result" class="result-box">
+                    Your report analysis will appear here.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- MEDICINE REMINDER -->
+        <section id="page-reminders" class="page">
+
+            <div class="feature-panel">
+                <h1>💊 Medicine Reminder</h1>
+
+                <p>Maintain your medicine schedule.</p>
+
+                <form id="reminder-form">
+
+                    <div class="form-group">
+                        <label for="medicine-name">Medicine Name</label>
+                        <input type="text" id="medicine-name"
+                            placeholder="Enter medicine name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="medicine-time">Medicine Time</label>
+                        <input type="time" id="medicine-time" required>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Add Reminder
+                    </button>
+
+                </form>
+
+                <h3>Your Reminders</h3>
+                <div id="reminder-list"></div>
+            </div>
+
+        </section>
+
+
+        <!-- HEALTH RECORDS -->
+        <section id="page-records" class="page">
+
+            <div class="feature-panel">
+                <h1>📁 Digital Health Records</h1>
+
+                <p>Maintain a list of your medical documents.</p>
+
+                <form id="record-form">
+
+                    <div class="form-group">
+                        <label for="record-name">Document Name</label>
+                        <input type="text" id="record-name"
+                            placeholder="Example: Blood Test Report" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="record-date">Document Date</label>
+                        <input type="date" id="record-date" required>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Save Record
+                    </button>
+
+                </form>
+
+                <h3>Saved Records</h3>
+                <div id="record-list"></div>
+            </div>
+
+        </section>
+
+
+        <!-- HEALTH TRACKER -->
+        <section id="page-tracker" class="page">
+
+            <div class="feature-panel">
+                <h1>📊 Daily Health Tracker</h1>
+
+                <p>Track your daily health activities.</p>
+
+                <form id="tracker-form">
+
+                    <div class="form-group">
+                        <label for="water">Water Intake (Glasses)</label>
+                        <input type="number" id="water"
+                            min="0" placeholder="Example: 8" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sleep">Sleep (Hours)</label>
+                        <input type="number" id="sleep"
+                            min="0" max="24" step="0.5"
+                            placeholder="Example: 8" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="steps">Daily Steps</label>
+                        <input type="number" id="steps"
+                            min="0" placeholder="Example: 5000" required>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Save Today's Data
+                    </button>
+
+                </form>
+
+                <div id="tracker-result" class="result-box">
+                    Your daily health data will appear here.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- HEALTH INSIGHTS -->
+        <section id="page-insights" class="page">
+
+            <h1>💡 Health Insights</h1>
+
+            <p>Small healthy habits can make a positive difference.</p>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>💧 Stay Hydrated</h3>
+                    <p>Drink water regularly throughout the day.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>😴 Quality Sleep</h3>
+                    <p>Maintain a consistent and healthy sleep schedule.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>🏃 Stay Active</h3>
+                    <p>Include regular physical activity in your routine.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>🥗 Balanced Diet</h3>
+                    <p>Eat a balanced diet with a variety of nutritious foods.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>🧘 Manage Stress</h3>
+                    <p>Take breaks and practise relaxation techniques.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
